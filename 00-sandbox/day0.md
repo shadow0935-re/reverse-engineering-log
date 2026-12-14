@@ -11,7 +11,7 @@ The things I understood intuitively are just the names of the commands in assemb
 I realized that this is genuinely hard because here you are dealing directly with allocating bytes and stuff like that, but I'm gonna keep working on it.
 
 ## Code (`types.c`)
-(I didn't write this snippet myself—just used it to test the compiler and see how it looks in IDA:)*
+(I didn't write this snippet myself—just used it to test the compiler and see how it looks in IDA:)
 ```c
 #include <stdio.h>
 

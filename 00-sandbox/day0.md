@@ -8,7 +8,7 @@ To be completely honest, this feels pretty complicated and confusing right now.
 
 The things I understood intuitively are just the names of the commands in assembly—like `mov`, `call`, `retn`, `push`—purely as words. After getting a bit of explanation on what they actually mean, I got that everything happens in two steps: there is the main command (or whatever it's called) and some addition to it, like a specific action or target. 
 
-I realized that this is genuinely hard because here you are dealing directly with allocating bytes and stuff like that, but we're gonna keep working on it.
+I realized that this is genuinely hard because here you are dealing directly with allocating bytes and stuff like that, but I'm gonna keep working on it.
 
 ## Code (`types.c`)
 ```c

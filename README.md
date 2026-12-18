@@ -15,10 +15,9 @@ Following a strict **20% theory / 80% hands-on** pipeline:
 
 Instead of a strict linear checklist, I revisit core concepts in deeper loops—combining theory with immediate hands-on binary analysis:
 
-* **Low-Level Basics:** C data types, stack frame layout (`RBP`/`RSP`), x86-64 registers & calling conventions.
-* **Control Flow & Logic:** Conditional jumps (`CMP`, `TEST`, `JZ`/`JNZ`), loops, bitwise operations (`XOR`, shifts).
-* **Binary Patching & Analysis:** Static analysis in Ghidra/IDA, patching instructions (`NOP`), understanding decompiled C vs. raw assembly.
-* **Automation & Internals:** Python scripts for keygens/automation, dynamic debugging, PE/ELF structure.
+* **Loop 1 (Foundations):** Reading basic disassembly, spotting control flow (`CMP`/`TEST`, jumps), and simple binary patching (`NOP`).
+* **Loop 2 (Data & Logic):** Loops, arrays, bitwise operations (`XOR`, shifts), and reversing basic encryption.
+* **Loop 3 (Internals & Tooling):** Dynamic debugging, memory structures, and writing Python scripts for keygens/automation.
 
 > *Daily logs are tracked chronologically inside `00-sandbox/` and `01-crackmes/` — rest days are skipped.*
 

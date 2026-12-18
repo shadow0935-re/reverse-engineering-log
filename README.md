@@ -13,12 +13,15 @@ Following a strict **20% theory / 80% hands-on** pipeline:
 
 ## Training Grid (Active Days)
 
-`[■] [■] [■] [■] [■] [□] [□] [□] [□] [□]` (Days 0–9)
-`[□] [□] [□] [□] [□] [□] [□] [□] [□] [□]` (Days 10–19)
-`[□] [□] [□] [□] [□] [□] [□] [□] [□] [□]` (Days 20–29)
+```text
+Days 00–09 │ ■ ■ ■ ■ ■ □ □ □ □ □
+Days 10–19 │ □ □ □ □ □ □ □ □ □ □
+Days 20–29 │ □ □ □ □ □ □ □ □ □ □
+```
 
 * `■` — Active RE session (Code / Disassembly / CrackMe)
 * *Rest days are skipped — the counter only tracks actual hands-on sessions.*
+
 
 ## Repository Structure
 - `00-sandbox/` — Controlled C/C++ snippets compiled to study specific assembly patterns

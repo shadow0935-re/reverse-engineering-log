@@ -11,13 +11,14 @@ Public engineering log documenting my progression in low-level programming, bina
 Following a strict **20% theory / 80% hands-on** pipeline:
 `Write C/C++ source -> Compile (GCC / MSVC) -> Disassemble & Analyze -> Document Assembly Patterns`
 
-## Roadmap Progress
-- [x] **Day 0:** Toolchain setup (MinGW-w64, IDA Pro) & first x86-64 stack/register analysis
-- [ ] **Phase 1:** C Data Types, Memory Layout & Basic x86-64 Instructions
-- [ ] **Phase 2:** Pointers, Arrays, C-Strings & Struct Offsets
-- [ ] **Phase 3:** Control Flow (`if/else`, loops), Bitwise Ops & Python Keygens
-- [ ] **Phase 4:** Dynamic Debugging (x64dbg), PE Headers & Basic Memory Scanning
-- [ ] **Phase 5:** C++ Internals (`this` pointer, `vtables`), DLL Injection & Inline Hooking
+## Training Grid (Active Days)
+
+`[■] [■] [■] [■] [■] [□] [□] [□] [□] [□]` (Days 0–9)
+`[□] [□] [□] [□] [□] [□] [□] [□] [□] [□]` (Days 10–19)
+`[□] [□] [□] [□] [□] [□] [□] [□] [□] [□]` (Days 20–29)
+
+* `■` — Active RE session (Code / Disassembly / CrackMe)
+* *Rest days are skipped — the counter only tracks actual hands-on sessions.*
 
 ## Repository Structure
 - `00-sandbox/` — Controlled C/C++ snippets compiled to study specific assembly patterns

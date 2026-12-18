@@ -11,17 +11,16 @@ Public engineering log documenting my progression in low-level programming, bina
 Following a strict **20% theory / 80% hands-on** pipeline:
 `Write C/C++ source -> Compile (GCC / MSVC) -> Disassemble & Analyze -> Document Assembly Patterns`
 
-## Training Grid (Active Days)
+## Learning Approach (Spiral Method)
 
-```text
-Days 00–09 │ ■ ■ ■ ■ ■ □ □ □ □ □
-Days 10–19 │ □ □ □ □ □ □ □ □ □ □
-Days 20–29 │ □ □ □ □ □ □ □ □ □ □
-```
+Instead of a strict linear checklist, I revisit core concepts in deeper loops—combining theory with immediate hands-on binary analysis:
 
-* `■` — Active RE session (Code / Disassembly / CrackMe)
-* *Rest days are skipped — the counter only tracks actual hands-on sessions.*
+* **Low-Level Basics:** C data types, stack frame layout (`RBP`/`RSP`), x86-64 registers & calling conventions.
+* **Control Flow & Logic:** Conditional jumps (`CMP`, `TEST`, `JZ`/`JNZ`), loops, bitwise operations (`XOR`, shifts).
+* **Binary Patching & Analysis:** Static analysis in Ghidra/IDA, patching instructions (`NOP`), understanding decompiled C vs. raw assembly.
+* **Automation & Internals:** Python scripts for keygens/automation, dynamic debugging, PE/ELF structure.
 
+> *Daily logs are tracked chronologically inside `00-sandbox/` and `01-crackmes/` — rest days are skipped.*
 
 ## Repository Structure
 - `00-sandbox/` — Controlled C/C++ snippets compiled to study specific assembly patterns

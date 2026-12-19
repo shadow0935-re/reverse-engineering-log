@@ -23,8 +23,6 @@ I successfully patched this instruction with `NOP`s:
 ```asm
 TEST EAX, EAX
 NOP
-NOP
-NOP
 MOVZX EAX, AL
 ```
 

@@ -65,3 +65,5 @@ At first, I didn't notice it at all, and only found it later with a bit of help�
 ## Final Thoughts
 
 Overall, that's it for today. I'm not 100% sure all of my steps are completely clear—especially the part about why a simple `NOP` patch might not have worked—because this binary was already a bit more complex, so I didn't understand everything ideally, and explaining it was even harder.
+
+> **Update / Reality Check:** After double-checking how `strcmp` works, the register doesn't hold my raw input after the `NOP` — it holds the non-zero return code from `strcmp` (since the passwords didn't match). Because `btn_clicked` checks `if (iVar1 == 0)`, any non-zero value bypasses the error branch.

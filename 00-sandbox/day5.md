@@ -68,3 +68,4 @@ Overall, that's it for today. I'm not 100% sure all of my steps are completely c
 
 > **Update / Reality Check:** Just a reminder—this is a learning log, not a textbook, so take my raw explanations with a grain of salt! Everything comes with experience (and hey, this is literally just Day 5). After double-checking how `strcmp` works, the register doesn't hold my raw input after the `NOP`—it holds the non-zero return code from `strcmp` (since the passwords didn't match). Because `btn_clicked` checks `if (iVar1 == 0)`, any non-zero value bypasses the error branch.
 
+**Binaries (Original & Patched):** [01-crackmes/02-zexor-v1](../01-crackmes/02-zexor-v1)

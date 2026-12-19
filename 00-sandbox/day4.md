@@ -40,3 +40,5 @@ Aside from just breaking it, I also thought a bit about how a program could be p
 * **Hashing (Anti-Tamper):** Then I realized (or rather remembered, since I already knew about this) that you can use hashing. If someone changes a line to `NOP`, the hash changes, and the program either immediately blocks execution and refuses to give the expected result, or silently logs it to ban the user's account later.
 
 That's all for today!
+
+**Binaries (Original & Patched):** [01-crackmes/01-really-easy](../01-crackmes/01-really-easy)

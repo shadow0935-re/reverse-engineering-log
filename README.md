@@ -11,16 +11,6 @@ Public engineering log documenting my progression in low-level programming, bina
 Following a strict **20% theory / 80% hands-on** pipeline:
 `Write C/C++ source -> Compile (GCC / MSVC) -> Disassemble & Analyze -> Document Assembly Patterns`
 
-## Learning Approach (Spiral Method)
-
-Instead of a strict linear checklist, I revisit core concepts in deeper loops—combining theory with immediate hands-on binary analysis:
-
-* **Loop 1 (Foundations):** Reading basic disassembly, spotting control flow (`CMP`/`TEST`, jumps), and simple binary patching (`NOP`).
-* **Loop 2 (Data & Logic):** Loops, arrays, bitwise operations (`XOR`, shifts), and reversing basic encryption.
-* **Loop 3 (Internals & Tooling):** Dynamic debugging, memory structures, and writing Python scripts for keygens/automation.
-
-> *Daily logs are tracked chronologically inside `00-sandbox/` and `01-crackmes/` — rest days are skipped.*
-
 ## Repository Structure
 - `00-sandbox/` — Controlled C/C++ snippets compiled to study specific assembly patterns
 - `01-crackmes/` — Reverse engineering write-ups and keygens

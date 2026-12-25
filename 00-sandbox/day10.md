@@ -12,7 +12,7 @@ When I opened the `main` function, I immediately realized that the actual passwo
 undefined8 main(void)
 {
   int iVar1;
-  undefined1 local_48[64];
+  undefined1 local_48;
   
   printf("Welcome to Easy Crack Me");
   printf("What is the Secret ?");
@@ -55,8 +55,56 @@ char checkPass(char *param_1)
 
 Looks pretty messy and complicated, right? Overall, I got the gist of it, and looking at the assembly code confirmed my thoughts:
 
-![Assembly Listing Part 1](path/to/your/first_assembly_screenshot.png)
-![Assembly Listing Part 2](path/to/your/second_assembly_screenshot.png)
+```asm
+00101149 55              PUSH       RBP
+0010114a 48 89 e5        MOV        RBP,RSP
+0010114d 48 89 7d f8     MOV        qword ptr [RBP + local_10],RDI
+00101151 48 8b 45 f8     MOV        RAX,qword ptr [RBP + local_10]
+00101155 0f b6 00        MOVZX      EAX,byte ptr [RAX]
+00101158 3c 73           CMP        AL,0x73
+0010115a 75 70           JNZ        LAB_001011cc
+0010115c 48 8b 45 f8     MOV        RAX,qword ptr [RBP + local_10]
+00101160 48 83 c0 01     ADD        RAX,0x1
+00101164 0f b6 00        MOVZX      EAX,byte ptr [RAX]
+00101167 3c 75           CMP        AL,0x75
+00101169 75 68           JNZ        LAB_001011d3
+0010116b 48 8b 45 f8     MOV        RAX,qword ptr [RBP + local_10]
+0010116f 48 83 c0 02     ADD        RAX,0x2
+00101173 0f b6 00        MOVZX      EAX,byte ptr [RAX]
+00101176 3c 64           CMP        AL,0x64
+00101178 75 59           JNZ        LAB_001011d3
+0010117a 48 8b 45 f8     MOV        RAX,qword ptr [RBP + local_10]
+0010117e 48 83 c0 03     ADD        RAX,0x3
+00101182 0f b6 00        MOVZX      EAX,byte ptr [RAX]
+00101185 3c 6f           CMP        AL,0x6f
+00101187 75 4a           JNZ        LAB_001011d3
+00101189 48 8b 45 f8     MOV        RAX,qword ptr [RBP + local_10]
+0010118d 48 83 c0 04     ADD        RAX,0x4
+00101191 0f b6 00        MOVZX      EAX,byte ptr [RAX]
+00101194 3c 30           CMP        AL,0x30
+00101196 75 3b           JNZ        LAB_001011d3
+00101198 48 8b 45 f8     MOV        RAX,qword ptr [RBP + local_10]
+0010119c 48 83 c0 05     ADD        RAX,0x5
+001011a0 0f b6 00        MOVZX      EAX,byte ptr [RAX]
+001011a3 3c 78           CMP        AL,0x78
+001011a5 75 2c           JNZ        LAB_001011d3
+001011a7 48 8b 45 f8     MOV        RAX,qword ptr [RBP + local_10]
+001011ab 48 83 c0 06     ADD        RAX,0x6
+001011af 0f b6 00        MOVZX      EAX,byte ptr [RAX]
+001011b2 3c 31           CMP        AL,0x31
+001011b4 75 1d           JNZ        LAB_001011d3
+001011b6 48 8b 45 f8     MOV        RAX,qword ptr [RBP + local_10]
+001011ba 48 83 c0 07     ADD        RAX,0x7
+001011be 0f b6 00        MOVZX      EAX,byte ptr [RAX]
+001011c1 3c 38           CMP        AL,0x38
+001011c3 75 0e           JNZ        LAB_001011d3
+001011c5 b8 01 00 00 00  MOV        EAX,0x1
+001011ca eb 07           JMP        LAB_001011d3
+                     LAB_001011cc
+001011cc b8 00 00 00 00  MOV        EAX,0x0
+001011d1 eb 00           JMP        LAB_001011d3
+                     LAB_001011d3
+```
 
 Way too many checks, isn't it? 
 

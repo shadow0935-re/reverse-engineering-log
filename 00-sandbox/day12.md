@@ -1,6 +1,6 @@
 # Day 12: Bit Off More Than I Could Chew (Shellcoding)
 
-Today is already Day 12 of my reverse engineering journey, and let's just say today I went after a fish way too big for my size. After easily solving two crackmes (difficulty 1.1 and 1.2, which are documented in the previous days — you can check out [day11.md](./day11.md)), I thought I was super smart and decided to jump straight into a 1.5 difficulty challenge. 
+Today is already Day 12 of my reverse engineering journey, and let's just say today I went after a fish way too big for my size. After easily solving two crackmes (difficulty 1.1 and 1.2, which are documented in [day10.md](./day10.md) and [day11.md](./day11.md)), I thought I was super smart and decided to jump straight into a 1.5 difficulty challenge. 
 
 Turns out, I picked the wrong kind of challenge for my current level — **toasterbirb's shellcoding** (where you actually have to write shellcode). At first, I didn't get that at all, so I classically started patching and NOPing out everything in sight. All my failed patched binaries (`shellcoding_2.0` through `shellcoding_2.8`) and test files (`get_number.png`) are saved right inside the [06-toasterbirb's-shellcoding folder](../01-crackmes/06-toasterbirb's-shellcoding), so I think it makes sense to keep everything I tried there.
 

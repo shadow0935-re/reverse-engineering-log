@@ -1,17 +1,6 @@
-# Reverse Engineering & Game Security Research Log
-
-Public engineering log documenting my progression in low-level programming, binary analysis, and Windows internals with a long-term focus on **Game Security & Anti-Cheat research**.
-
-## Focus Areas
-- **Languages:** C, C++, x86-64 Assembly, Python (automation & keygens)
-- **OS Internals:** Windows Architecture, PE Format, WinAPI, Process Memory, Kernel Mode (Ring 0)
-- **Tooling:** IDA Pro, Ghidra, x64dbg, Cheat Engine, WinDbg
-
-## Methodology
-Following a strict **20% theory / 80% hands-on** pipeline:
-`Write C/C++ source -> Compile (GCC / MSVC) -> Disassemble & Analyze -> Document Assembly Patterns`
-
 ## Repository Structure
-- `00-sandbox/` — Controlled C/C++ snippets compiled to study specific assembly patterns
-- `01-crackmes/` — Reverse engineering write-ups and keygens
-- `02-notes/` — Personal reference sheets (calling conventions, assembly idioms, Windows internals)
+* `00-sandbox/` — Controlled C/C++ snippets, assembly experiments, and initial log notes
+* `01-crackmes/` — Reverse engineering write-ups and keygens
+* `03-case-studies/` — Real-world target experiments and proof-based write-ups
+
+> <span style="color: #8b949e;">*Note: Missing folders (including `02-notes/` or any listed section) simply mean I haven't published or started that track yet — some reference material stays in my head for now.*</span>

@@ -1,4 +1,4 @@
-## Day 13
+## Day 13 — Reversing FIFA 14 (Offline)
 
 So, well, it's already day 13 of my journey in reverse engineering, and for the third week I decided to do an experiment and big practice, more precisely reversing my first real game using FIFA 14 (offline) as an example. To be honest, I'm not doing this completely on my own — I'll be using AI as a helper too, because on day 13 there's no way I'm breaking down a real game solo; this is an experiment and part of learning. I won't go deep into what connects me to this great game. Here I want to write that this week there won't be the usual notes of what I understood like in the previous days. So that everything is nice and structured, at the end of this week I'll create a separate folder with my experiment — what I proved, what I understood, and what I achieved. I'll try to format everything as cool as possible with proof. I think it'll be interesting.
 
